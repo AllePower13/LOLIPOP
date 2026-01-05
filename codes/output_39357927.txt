@@ -1,0 +1,89 @@
+[ECMWF-INFO -sbatch] - -------------------------------------------------------------------------------------
+[ECMWF-INFO -sbatch] -  This is the ECMWF jobfilter
+[ECMWF-INFO -sbatch] -  +++ Please report issues using the Support portal +++
+[ECMWF-INFO -sbatch] -  +++ https://support.ecmwf.int                     +++
+[ECMWF-INFO -sbatch] -  /usr/local/bin/ecsbatch: size: 52065, mtime: Wed Feb 12 19:10:58 2025
+[ECMWF-INFO -sbatch] - -------------------------------------------------------------------------------------
+[ECMWF-INFO -sbatch] - Time at submit: Thu Feb 13 13:08:23 2025 (1739452103.8243191) on ac6-101.bullx:/etc/ecmwf/nfs/dh2_2_perm_b/ecme0663/LOLIPOP/codes
+[ECMWF-INFO -sbatch] - --- SLURM VARIABLES ---
+[ECMWF-INFO -sbatch] - EC_CLUSTER=ac
+[ECMWF-INFO -sbatch] - SLURM_EXPORT_ENV=ALL
+[ECMWF-INFO -sbatch] - SBATCH_EXPORT=NONE
+[ECMWF-INFO -sbatch] - -----------------------
+[ECMWF-INFO -sbatch] - jobscript: /etc/ecmwf/nfs/dh2_2_perm_b/ecme0663/LOLIPOP/codes/run_Task-1.sh
+[ECMWF-INFO -sbatch] - --- SCRIPT OPTIONS ---
+[ECMWF-INFO -sbatch] - #SBATCH --job-name=Montanarini_LOLIPOP
+[ECMWF-INFO -sbatch] - #SBATCH --output=output_%j.txt
+[ECMWF-INFO -sbatch] - #SBATCH --error=error_%j.txt
+[ECMWF-INFO -sbatch] - #SBATCH --time=20:00:00
+[ECMWF-INFO -sbatch] - -----------------------
+[ECMWF-INFO -sbatch] - --- POST-PROCESSED OPTIONS ---
+[ECMWF-INFO -sbatch] - ARG --positional=['run_Task-1.sh']
+[ECMWF-INFO -sbatch] - ARG --error=error_%j.txt
+[ECMWF-INFO -sbatch] - ARG --job_name=Montanarini_LOLIPOP
+[ECMWF-INFO -sbatch] - ARG --output=output_%j.txt
+[ECMWF-INFO -sbatch] - ARG --time=20:00:00
+[ECMWF-INFO -sbatch] - ------------------------------
+[ECMWF-INFO -sbatch] - jobtag: ecme0663-Montanarini_LOLIPOP-1x2-/etc/ecmwf/nfs/dh2_2_perm_b/ecme0663/LOLIPOP/codes/output__JOBID_.txt
+[ECMWF-INFO -sbatch] - ------------------------------
+[ECMWF-INFO -sbatch] - Average Walltime 1701 with a Standard Deviation 2662
+[ECMWF-INFO -sbatch] - Runtime history
+[ECMWF-INFO -sbatch] -   Date               | Cores   Cluster   Walltime       Mem
+[ECMWF-INFO -sbatch] -   13.02.2025 - 12:14 | 2          ac         822        8000M     
+[ECMWF-INFO -sbatch] -   31.01.2025 - 20:10 | 2          ac         7192       8000M     
+[ECMWF-INFO -sbatch] -   30.01.2025 - 09:36 | 2          ac         348        8000M     
+[ECMWF-INFO -sbatch] -   29.01.2025 - 20:12 | 2          ac         6838       8000M     
+[ECMWF-INFO -sbatch] -   29.01.2025 - 16:09 | 2          ac         792        8000M     
+[ECMWF-INFO -sbatch] -   29.01.2025 - 15:19 | 2          ac         155        8000M     
+[ECMWF-INFO -sbatch] -   29.01.2025 - 12:38 | 2          ac         149        8000M     
+[ECMWF-INFO -sbatch] -   27.01.2025 - 13:35 | 2          ac         5854       8000M     
+[ECMWF-INFO -sbatch] -   24.01.2025 - 19:02 | 2          ac         5044       8000M     
+[ECMWF-INFO -sbatch] -   24.01.2025 - 17:40 | 2          ac         4          8000M     
+[ECMWF-INFO -sbatch] -   24.01.2025 - 12:07 | 2          ac         3          8000M     
+[ECMWF-INFO -sbatch] -   24.01.2025 - 11:58 | 2          ac         3          8000M     
+[ECMWF-INFO -sbatch] -   24.01.2025 - 11:32 | 2          ac         3          8000M     
+[ECMWF-INFO -sbatch] -   24.01.2025 - 11:17 | 2          ac         4          8000M     
+[ECMWF-INFO -sbatch] -   24.01.2025 - 11:14 | 2          ac         3          8000M     
+[ECMWF-INFO -sbatch] -   24.01.2025 - 00:31 | 2          ac         5          8000M     
+[ECMWF-INFO -sbatch] - ['/usr/bin/sbatch', '--error=error_%j.txt', '--job-name=Montanarini_LOLIPOP', '--output=output_%j.txt', '--time=20:00:00', '--licenses=h2resw01', '--export=EC_user_time_limit=20:00:00', '/etc/ecmwf/nfs/dh2_2_perm_b/ecme0663/LOLIPOP/codes/run_Task-1.sh']
+[ECMWF-INFO -sbatch] - sbatch executed on ac
+[ECMWF-INFO -sbatch] - Job queued on ac using method local
+[ECMWF-INFO -sbatch] - Submitted batch job 39357927
+/usr/local/bin:/usr/bin:/usr/local/sbin:/usr/sbin:/home/ecme0663/bin
+Script started at:  2025-02-13 13:08:40.956447
+Start computing... 
+First loop
+Single dataset managment at a time:  lol0
+Single dataset managment at a time:  clo1
+Single dataset managment at a time:  clo2
+Single dataset managment at a time:  clo3
+Single dataset managment at a time:  clo4
+Single dataset managment at a time:  clo5
+Single dataset managment at a time:  clo6
+Single dataset managment at a time:  clo7
+Single dataset managment at a time:  clo8
+Single dataset managment at a time:  clo9
+Single dataset managment at a time:  lol1
+Single dataset managment at a time:  wlo1
+Single dataset managment at a time:  wlo2
+Single dataset managment at a time:  wlo3
+Single dataset managment at a time:  wlo4
+Single dataset managment at a time:  wlo5
+Single dataset managment at a time:  wlo6
+Single dataset managment at a time:  wlo7
+Single dataset managment at a time:  wlo8
+Single dataset managment at a time:  wlo9
+Ensamble analysis by variaibles, 
+Variable:  tas
+Ensamble analysis by variaibles, 
+Variable:  ta
+Variable  ta  Took:  0:12:22.019578
+Ensamble analysis by variaibles, 
+Variable:  rlut
+Variable  rlut  Took:  0:00:34.434767
+Ensamble analysis by variaibles, 
+Variable:  rlutcs
+Variable  rlutcs  Took:  0:00:27.941722
+Script Ended at  2025-02-13 13:24:11.384606
+Time employed:  0:15:30.428128
+Job completato.
